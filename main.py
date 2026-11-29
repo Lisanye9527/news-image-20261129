@@ -303,11 +303,16 @@ def build_image():
               draw_balloon)
     y += row_h + 12
 
-    # Footer: sources.
-    foot_font = load_font_cached("sans", False, 15)
+    # Footer: sources. Shrink the font if the line would overflow.
+    foot_size = 15
+    foot_font = load_font_cached("sans", False, foot_size)
     foot = ("Sources: USGS, Reuters, Associated Press, CNN, Al Jazeera — "
             "as reported on 29 November 2026. Drawn in code; no photographs.")
     fw = draw.textlength(foot, font=foot_font)
+    while fw > W - 40 and foot_size > 11:
+        foot_size -= 1
+        foot_font = load_font_cached("sans", False, foot_size)
+        fw = draw.textlength(foot, font=foot_font)
     draw.text(((W - fw) / 2, y + 2), foot, font=foot_font, fill=GREY)
     return img
 
