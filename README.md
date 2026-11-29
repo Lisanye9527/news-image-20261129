@@ -1,4 +1,6 @@
-[![make.fun entry](https://make.fun/api/badges/entry/Lisanye9527/news-image-20261129/image.svg)](https://make.fun/bounty/news-image-20261129) [![round](https://make.fun/api/badges/round/Lisanye9527/news-image-20261129/image.svg)](https://make.fun/bounty/news-image-20261129) [![reward](https://make.fun/api/badges/reward/Lisanye9527/news-image-20261129/image.svg)](https://make.fun/bounty/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/Lisanye9527/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/Lisanye9527/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 # The World in One Page — Sunday 29 November 2026
 
