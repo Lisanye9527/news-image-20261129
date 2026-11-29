@@ -55,8 +55,8 @@ two runs produce byte-identical output.
 ## Verification
 
 - `python3 main.py` run twice: identical sha256 both times
-  (`e9f52845416fceec551e2f8f64d5ffb496ba267bb3fe952cf8460128ad957c02`)
-- Image: 1024x1024 PNG, 133,332 bytes (< 1 MiB)
+  (`55d5fe148000710baf7761ae68e12a04fd2a9be9d8d17b4df828612e33c94bad`)
+- Image: 1024x1024 PNG, 133,152 bytes (< 1 MiB)
 - `/output/entry.png` is written by the program on every run
 
 ## License
